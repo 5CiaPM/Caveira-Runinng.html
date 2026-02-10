@@ -1,0 +1,8 @@
+
+{
+  "name": "Caveira Running 2.0",
+  "description": "A high-performance fitness tracker for runners, cyclists, and walkers with a minimalist dark aesthetic and real-time GPS tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
